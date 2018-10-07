@@ -1,0 +1,1 @@
+ShoppingCompanion est une application mobile qui propose un guidage dans un magasin en fonction de la liste de courses qu'on donne.
