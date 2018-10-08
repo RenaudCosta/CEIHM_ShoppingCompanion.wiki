@@ -7,8 +7,9 @@ Une initiative similaire fut proposée en 2009, par les magasins Auchan, par le 
 
 Actuellement, c'est la marque Carrefour qui propose (via son application "Carrefour & Moi") le plan et la géolocalisation des produits / promo de son magasin Carrefour Villiers-En-Bière (uniquement). Il s'agit certainement d'une phase de tests utilisateurs.
 
-### Sources : 
 ***
+
+### Sources : 
 
 Projet auchan :
 
