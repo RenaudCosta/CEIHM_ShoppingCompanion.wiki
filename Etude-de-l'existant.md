@@ -14,6 +14,7 @@ Projet auchan :
 
 https://www.01net.com/actualites/auchan-calcule-litineraire-ideal-pour-faire-ses-courses-en-magasin-400580.html
 https://www.ideeslocales.fr/auchan-optimise-le-parcours-client-grace-au-systeme-keyshopping/
+
 Projet carrefour :
 
 http://www.carrefour.fr/magasin/villiers-en-biere/actualites/la-geolocalisation-dans-votre-app-carrefour-moi-36206
