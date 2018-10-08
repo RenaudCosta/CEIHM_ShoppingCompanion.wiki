@@ -3,7 +3,7 @@ Aujourd’hui sur le marché de l’application mobile, il existe différents ty
 Cependant, il n’existe aucune application permettant un ordonnancement de la liste des courses en fonction de la disposition des rayons, ni d’une visualisation du chemin à prendre pour faire ses courses en un seul trajet dans le magasin (pathfinding).
 
 ### Existant
-Une initiative similaire fut proposée en 2009, par les magasins Auchan, par le biais de leur site web, et à l’accès de bornes informatique dans le magasin lui-même, permettant d’avoir une carte (imprimée) du magasin indiquant le trajet à suivre. Malheureusement, ce système n'a pas fonctionné, ce qui peut s'expliquer par le fait qu'à l'époque, les smartphones n'étaient pas du tout communs. Nous penser qu'avec la démocratisation relativement récente des smartphones, le système peut être viable de nos jours. Ce système a été baptisé KeyShopping.
+Une initiative similaire fut proposée en 2009, par les magasins Auchan, par le biais de leur site web, et à l’accès de bornes informatique dans le magasin lui-même, permettant d’avoir une carte (imprimée) du magasin indiquant le trajet à suivre. Malheureusement, ce système n'a pas fonctionné, ce qui peut s'expliquer par le fait qu'à l'époque, les smartphones n'étaient pas du tout communs. Nous pensons qu'avec la démocratisation relativement récente des smartphones, le système peut être viable de nos jours. Ce système a été baptisé KeyShopping.
 
 Actuellement, c'est la marque Carrefour qui propose (via son application "Carrefour & Moi") le plan et la géolocalisation des produits / promo de son magasin Carrefour Villiers-En-Bière (uniquement). Il s'agit certainement d'une phase de tests utilisateurs.
 
