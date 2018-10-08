@@ -1,4 +1,4 @@
 De nos jours, lorsque nous faisons les courses en supermarché, il existe un problème auquel aucune solution informatique n'a été apportée. Le problème des allés et retours entre les rayons. Certaines personnes détestent perdre du temps dans les rayons à chercher un produit. 
 
 L'objectif de notre application est simple : réduire le temps passer à faire ses courses.
-ShoppingCompanion est une application mobile qui propose un guidage dans un magasin en fonction de la liste de courses qu'on donne. Elle permet d'établir le chemin le plus court à prendre pour récupérer la totalité des produits de la liste.
+ShoppingCompanion est une application mobile qui propose un guidage dans un magasin en fonction de la liste de course mise en entrée. Elle permet d'établir le chemin le plus court à prendre pour récupérer la totalité des produits de la liste.
